@@ -1,2 +1,2 @@
-# sectre-santa-family
+# secret-santa-family
 xmas mission game
